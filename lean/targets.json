@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-030434-C9D3-FactorialDivisibilityExcessHasBinaryNormalOrder",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "403a754942ddd5a46323989d44d3fe00b78a33caedd454f6835c077b5d18e9a9",
+      "source": {
+        "revision": "e37026244fbef84ead395df1dc5efc1cecc921ef",
+        "path": "README.md",
+        "sha256": "c224ad933e36d76c2de3b187fd546e5a2fb6dab0cf0637601afc5629d47ed8a3",
+        "authors": [
+          "Eric Li"
+        ],
+        "locator": "Section 9, Question 9.3, on the explicit binary leading coefficient.",
+        "prior_credit": "Paul Erdős and Ronald Graham asked about the typical and average excess in their 1980 monograph, printed page 77. Eric Li gave a density-one lower bound and a pointwise upper bound in Theorems 1.1 and 1.2 before asking for the exact binary normal-order coefficient in Question 9.3."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every fixed integer $k\\ge 2$, is $(k-1)/\\log 2$ the density-one leading coefficient of $g_k(n)$? More precisely, for every $\\varepsilon>0$, does the following hold as the integer $X\\ge 2$ tends to infinity?\n\n$$\n\\lim_{X\\to\\infty}\n\\frac{1}{X}\n\\#\\left\\{n\\in\\mathbb{Z}: X\\le n<2X,\\ \n  \\left|\\frac{g_k(n)}{\\log n}-\\frac{k-1}{\\log 2}\\right|>\\varepsilon\\right\\}=0.\n$$",
+          "title": "The binary normal-order constant for factorial divisibility excess",
+          "value": "Determines whether the binary upper coefficient is the exact density-one leading term for every fixed number of factorials, by controlling the frequency of deviations of the normalized excess."
+        },
+        "zh": {
+          "statement": "对每个固定的整数 $k\\ge 2$，$(k-1)/\\log 2$ 是否是 $g_k(n)$ 的密度一首项系数？具体地，对每个 $\\varepsilon>0$，当整数 $X\\ge 2$ 趋于无穷时，下列极限是否成立？\n\n$$\n\\lim_{X\\to\\infty}\n\\frac{1}{X}\n\\#\\left\\{n\\in\\mathbb{Z}: X\\le n<2X,\\ \n  \\left|\\frac{g_k(n)}{\\log n}-\\frac{k-1}{\\log 2}\\right|>\\varepsilon\\right\\}=0.\n$$",
+          "title": "阶乘整除超额的二进制正规阶系数",
+          "value": "通过控制归一化超额的偏差比例，判定二进制上界系数是否是每个固定阶乘个数所对应的精确密度一首项系数。"
+        }
+      }
+    }
+  }
 }
